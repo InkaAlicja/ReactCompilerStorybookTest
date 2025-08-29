@@ -27,4 +27,9 @@ export default ({ config }) => ({
   web: {
     favicon: "./assets/favicon.png",
   },
+   expo: {
+    experiments: {
+      reactCompiler: true,
+    },
+  },
 });
